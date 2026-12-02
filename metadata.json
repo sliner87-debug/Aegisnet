@@ -1,0 +1,6 @@
+{
+  "name": "AegisNet",
+  "description": "Cross-platform mobile network security suite with real-time threat monitoring, WiFi diagnostics, automatic AES-256 packet encryption, weekly AI privacy reports with one-click remediation, biometric log vault, and Google Drive backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
