@@ -30,6 +30,10 @@ jobs:
           NPM_CONFIG_LEGACY_PEER_DEPS: 'true'
         run: |
           npm install --legacy-peer-deps
+          if [ -d node_modules/react ] && [ ! -d node_modules/react-is ]; then
+            REACT_MAJOR=$(node -e "console.log(JSON.parse(require('fs').readFileSync('./node_modules/react/package.json','utf8')).version.split('.')[0])" 2>/dev/null || echo "19")
+            npm install --legacy-peer-deps --no-save "react-is@^${REACT_MAJOR}.0.0"
+          fi
           npm run build
 
       - name: Set up and sync Android project
